@@ -1,0 +1,13 @@
+[package]
+name = "sdphys3d"
+version = "0.0.1"
+edition = "2024"
+authors = ["0xAA55 <838816058@qq.com>"]
+readme = "Readme.md"
+license-file = "LICENSE"
+description = "Physics Engine using SDF-ray marching technique to detect collision in Rust"
+repository = "https://github.com/0xAA55/sdphys3d"
+keywords = ["GameEngine", "Physics", "3D", "SDF", "raymarch"]
+
+[dependencies]
+vkobject-rs = "0.0"
